@@ -37,4 +37,4 @@
 
 ### 📫 Say hi
 
-DMs open on X: [@paultrinhdp](https://x.com/paultrinhdp)
+Find me on X: [@paultrinhdp](https://x.com/paultrinhdp)
