@@ -24,6 +24,12 @@
 - 💬 **Chat channels**: getting agents to behave well on Zalo, including on personal accounts
 - 🦀 **Rust backends**: small, fast services that keep running without attention
 
+### 🧪 Built with Grok
+
+| Project | What it is |
+|---|---|
+| [**openclaw-zalo-grok**](https://github.com/paultrinhdp/openclaw-zalo-grok) | Vietnamese guide to running xAI's **Grok** (`grok-4.7`) as an assistant on a personal Zalo account with OpenClaw: setup, a safe allowlist config, and gotchas from a live end-to-end test. |
+
 ### 🌱 Open source
 
 | Project | What I did | Status |
@@ -33,7 +39,7 @@
 ### 🔭 Right now
 
 - Contributing Zalo fixes to OpenClaw
-- Exploring Grok models for agent reasoning and Vietnamese-language support
+- Running Grok on Zalo and testing how well it handles Vietnamese
 
 ### 📫 Say hi
 
