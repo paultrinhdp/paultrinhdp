@@ -1,20 +1,49 @@
 # Paul Trinh
 
-Software engineer and team lead in Hanoi, Vietnam. Builds production systems where software meets hardware and older systems: RFID readers on warehouse floors, GPS black boxes in trucks, PLCs on factory lines, EDI at a container port. More recently: data sync for factories and AI services that run in production.
+**Software engineer and team lead · Hanoi, Vietnam**
+RFID, IoT, system integration and backend systems for factories, logistics and fintech. AI services in production.
+
+[trinhdinhphuong.com](https://trinhdinhphuong.com) · [aiclawtop.com](https://aiclawtop.com/) · [X @paultrinhdp](https://x.com/paultrinhdp) · admin@motiontechvn.com
+
+---
+
+Production systems where software meets hardware and older systems: RFID readers on warehouse floors, GPS black boxes in trucks, PLCs on factory lines, EDI at a container port, payment flows in a telecom app. Team lead on most of them: architecture, delivery, code review and mentoring.
+
+## Industries
+
+| Industry | Systems shipped |
+|---|---|
+| Retail and warehousing | RFID tracking for samples and finished goods (Impinj Speedway readers, Chainway handhelds) |
+| Ports and logistics | EDI for a container port; truck and container management with customer service app |
+| Fleet and industrial plants | GPS and black-box tracking for vehicles, plants and transport companies |
+| Manufacturing | Factory data sync platform: ETL, NAS file transfer, validation and error detection |
+| Telecom | Wi-Fi sharing app with payments, mobile apps and data pipeline |
+| Chemistry and pharma research | AI platform for compound analysis: SMILES parsing, activity, toxicity and reactivity prediction |
+| Fintech and blockchain | Cryptocurrency exchange, launchpad, block explorer |
+| Education and e-commerce | University website and retail, supply chain and e-commerce systems in Java |
 
 ## Work
 
 | Years | Role | What was built |
 |---|---|---|
-| 2025 | Team lead | AI platform for chemical compound analysis: structure parsing from SMILES, activity and toxicity prediction. Python, FastAPI, RDKit, DeepChem, Docker |
-| 2024 | Team lead | Factory data sync platform: ETL workflows, NAS file transfer, validation and error detection for reload jobs. Rust, Python, React |
-| 2019 – 2024 | Team lead | RFID sample tracking for a sports retail chain (Impinj Speedway, Chainway handhelds). EDI for a container port. GPS and black-box tracking for fleets and plants. Wi-Fi sharing app with payments. Launchpad and block explorer. Rust, Go, React, Kafka |
+| 2025 | Team lead | AI platform for chemical compound analysis. System architecture, AI model integration over REST, testing pipelines and CI/CD, containerized on-premise deployment. Python, FastAPI, RDKit, DeepChem, PostgreSQL, React, Docker |
+| 2024 | Team lead | Factory data sync platform. ETL workflows, automated NAS file transfer, data classification and validation for reliable reloads. Rust, Python, React |
+| 2019 – 2024 | Team lead | RFID, EDI, GPS, Wi-Fi sharing and blockchain projects above. Microservices and REST APIs tuned for low latency; planning, code review, mentoring, coordination with QA and DevOps. Rust, Go, React, Swift, Kafka |
 | 2018 – 2019 | Full stack developer | Cryptocurrency exchange. Go, Ruby, Java, Solidity, Kafka |
-| 2014 – 2018 | Java developer | Enterprise and e-commerce systems in Java, Spring, microservices |
+| 2017 – 2018 | Full stack developer | Backend for a blockchain-based social network. Java, Spring Boot, C++, Android, AWS |
+| 2014 – 2017 | Java developer | University website, enterprise and e-commerce systems. Java, Spring Boot, AngularJS, PostgreSQL, Oracle, microservices |
 
 ## Stack
 
-Rust, Go, Java, Python, TypeScript. PostgreSQL, Redis, Kafka. Docker, CI/CD on Linux and AWS. RFID, PLC (TIA Portal), MikroTik, GPS devices.
+| Area | Tools |
+|---|---|
+| Languages | Rust, Go, Java, Python, TypeScript, C/C++, C#, Swift, Solidity |
+| Backend | Microservices, REST, WebSocket, Spring Boot, FastAPI |
+| Data | PostgreSQL, MySQL, Oracle, SQL Server, MongoDB, Cassandra, Redis, Kafka |
+| Infrastructure | Linux, AWS, Docker, nginx, Jenkins, CI/CD, Grafana |
+| Devices and industrial | RFID (Impinj Speedway, Chainway), PLC (Siemens TIA Portal), MikroTik, GPS black boxes, EDI |
+| AI | Model serving over FastAPI, RDKit, DeepChem |
+| Frontend and mobile | React, Next.js, Android, iOS |
 
 ## Projects and open source
 
@@ -33,4 +62,4 @@ Rust, Go, Java, Python, TypeScript. PostgreSQL, Redis, Kafka. Docker, CI/CD on L
 
 ## Contact
 
-[trinhdinhphuong.com](https://trinhdinhphuong.com) · [aiclawtop.com](https://aiclawtop.com/) · [X @paultrinhdp](https://x.com/paultrinhdp) · admin@motiontechvn.com
+admin@motiontechvn.com · [trinhdinhphuong.com](https://trinhdinhphuong.com)
