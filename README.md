@@ -49,6 +49,7 @@ Production systems where software meets hardware and older systems: RFID readers
 
 | Project | What it is | Status |
 |---|---|---|
+| [vietnam-address](https://github.com/paultrinhdp/vietnam-address) | TypeScript library and CLI that converts pre-2025 Vietnamese addresses to the 2025 two-level format. Resolves wards that were split between several new wards from the street name, using an OpenStreetMap index: 82% correct vs 4% for the closest existing library on 6,000 held-out addresses | [Published on npm](https://www.npmjs.com/package/vietnam-address) |
 | [AI Claw Top](https://aiclawtop.com/) | Directory of the AI agent ecosystem | Live |
 | [OpenClaw](https://github.com/openclaw/openclaw) | [Keep ignored chats unread on personal Zalo accounts](https://github.com/openclaw/openclaw/pull/213363): fix, regression tests, live test on a real account | In review |
 | [openclaw-zalo-grok](https://github.com/paultrinhdp/openclaw-zalo-grok) | Vietnamese guide to running Grok as an assistant on personal Zalo, with a safe allowlist config | Published |
