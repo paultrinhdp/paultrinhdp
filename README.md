@@ -3,7 +3,7 @@
 **Software engineer and team lead · Hanoi, Vietnam**
 RFID, IoT, system integration and backend systems for factories, logistics and fintech. AI services in production.
 
-[trinhdinhphuong.com](https://trinhdinhphuong.com) · [aiclawtop.com](https://aiclawtop.com/) · [X @paultrinhdp](https://x.com/paultrinhdp) · admin@motiontechvn.com
+[trinhdinhphuong.com](https://trinhdinhphuong.com) · [aiclawtop.com](https://aiclawtop.com/) · [motiontechvn.com](https://motiontechvn.com) · [X @paultrinhdp](https://x.com/paultrinhdp) · admin@motiontechvn.com
 
 ---
 
@@ -62,4 +62,4 @@ Production systems where software meets hardware and older systems: RFID readers
 
 ## Contact
 
-admin@motiontechvn.com · [trinhdinhphuong.com](https://trinhdinhphuong.com)
+admin@motiontechvn.com · [motiontechvn.com](https://motiontechvn.com) · [trinhdinhphuong.com](https://trinhdinhphuong.com)
